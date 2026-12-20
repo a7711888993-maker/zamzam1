@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">لانشر زمزم</string>
+    <string name="search_hint">ابحث عن تطبيق…</string>
+    <string name="settings_title">الإعدادات</string>
+    <string name="language_label">اللغة</string>
+    <string name="language_arabic">العربية</string>
+    <string name="language_english">English</string>
+    <string name="dark_mode_label">الوضع الداكن</string>
+    <string name="back">رجوع</string>
+    <string name="media_previous">المقطع السابق</string>
+    <string name="media_play_pause">تشغيل / إيقاف</string>
+    <string name="media_next">المقطع التالي</string>
+    <string name="app_launch_failed">تعذّر فتح %1$s</string>
+</resources>

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Zamzam Launcher</string>
+    <string name="search_hint">Search apps…</string>
+    <string name="settings_title">Settings</string>
+    <string name="language_label">Language</string>
+    <string name="language_arabic">العربية</string>
+    <string name="language_english">English</string>
+    <string name="dark_mode_label">Dark mode</string>
+    <string name="back">Back</string>
+    <string name="media_previous">Previous track</string>
+    <string name="media_play_pause">Play / Pause</string>
+    <string name="media_next">Next track</string>
+    <string name="app_launch_failed">Could not open %1$s</string>
+</resources>

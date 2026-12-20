@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.Zamzam" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/zamzam_primary</item>
+        <item name="colorPrimaryDark">@color/zamzam_primary_dark</item>
+        <item name="colorAccent">@color/zamzam_primary</item>
+        <item name="colorSurface">@color/surface_light</item>
+        <item name="colorOnSurface">@color/on_surface_light</item>
+        <item name="colorOnSurfaceVariant">@color/on_surface_variant_light</item>
+        <item name="android:windowBackground">@color/surface_light</item>
+        <item name="android:statusBarColor">@color/surface_light</item>
+        <item name="android:navigationBarColor">@color/surface_light</item>
+
+        <item name="colorGlassFill">@color/glass_fill_light</item>
+        <item name="colorGlassFillPressed">@color/glass_fill_pressed_light</item>
+        <item name="colorGlassBorder">@color/glass_border_light</item>
+        <item name="colorGlassBorderPressed">@color/glass_border_pressed_light</item>
+        <item name="colorIconActionPressed">@color/icon_action_pressed_light</item>
+        <item name="colorClockText">@color/clock_text_light</item>
+        <item name="colorClockShadow">@color/clock_shadow_light</item>
+        <item name="colorWallpaperTop">@color/wallpaper_top_light</item>
+        <item name="colorWallpaperBottom">@color/wallpaper_bottom_light</item>
+    </style>
+
+    <style name="Widget.Zamzam" parent="" />
+
+    <style name="Widget.Zamzam.IconButton" parent="Widget.AppCompat.ImageButton">
+        <item name="android:layout_width">44dp</item>
+        <item name="android:layout_height">44dp</item>
+        <item name="android:background">@drawable/bg_icon_action_selector</item>
+        <item name="android:padding">10dp</item>
+        <item name="android:tint">?attr/colorOnSurface</item>
+    </style>
+
+    <style name="Widget.Zamzam.GlassCard" parent="">
+        <item name="android:background">@drawable/bg_glass_card</item>
+    </style>
+</resources>

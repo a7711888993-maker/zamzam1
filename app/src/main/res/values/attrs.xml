@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <attr name="colorGlassFill" format="color" />
+    <attr name="colorGlassFillPressed" format="color" />
+    <attr name="colorGlassBorder" format="color" />
+    <attr name="colorGlassBorderPressed" format="color" />
+    <attr name="colorIconActionPressed" format="color" />
+    <attr name="colorClockText" format="color" />
+    <attr name="colorClockShadow" format="color" />
+    <attr name="colorWallpaperTop" format="color" />
+    <attr name="colorWallpaperBottom" format="color" />
+</resources>

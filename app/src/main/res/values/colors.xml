@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="zamzam_primary">#2BB3A3</color>
+    <color name="zamzam_primary_dark">#1E8C7F</color>
+    <color name="surface_light">#F5F6F8</color>
+    <color name="on_surface_light">#1A1C1E</color>
+    <color name="on_surface_variant_light">#5B6066</color>
+    <color name="surface_dark">#121416</color>
+    <color name="on_surface_dark">#F0F1F3</color>
+    <color name="on_surface_variant_dark">#A3A8AD</color>
+    <color name="search_box_light">#E7E9EC</color>
+    <color name="search_box_dark">#1E2124</color>
+
+    <!-- Glass-card palette, matched to Qidi launcher's card design -->
+    <color name="glass_fill_light">#E6FFFFFF</color>
+    <color name="glass_fill_pressed_light">#F2FFFFFF</color>
+    <color name="glass_border_light">#33000000</color>
+    <color name="glass_border_pressed_light">#4D000000</color>
+
+    <color name="glass_fill_dark">#F24A5A5D</color>
+    <color name="glass_fill_pressed_dark">#F75B6D70</color>
+    <color name="glass_border_dark">#35FFFFFF</color>
+    <color name="glass_border_pressed_dark">#66FFFFFF</color>
+
+    <color name="icon_action_pressed_light">#1F000000</color>
+    <color name="icon_action_pressed_dark">#2EFFFFFF</color>
+
+    <color name="clock_text_light">#1A1C1E</color>
+    <color name="clock_shadow_light">#33000000</color>
+    <color name="clock_text_dark">#FFF7F8F6</color>
+    <color name="clock_shadow_dark">#660D1112</color>
+
+    <color name="wallpaper_top_dark">#1B2426</color>
+    <color name="wallpaper_bottom_dark">#0D1112</color>
+    <color name="wallpaper_top_light">#DCEDEA</color>
+    <color name="wallpaper_bottom_light">#F5F6F8</color>
+</resources>

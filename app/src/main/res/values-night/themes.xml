@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.Zamzam" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/zamzam_primary</item>
+        <item name="colorPrimaryDark">@color/zamzam_primary_dark</item>
+        <item name="colorAccent">@color/zamzam_primary</item>
+        <item name="colorSurface">@color/surface_dark</item>
+        <item name="colorOnSurface">@color/on_surface_dark</item>
+        <item name="colorOnSurfaceVariant">@color/on_surface_variant_dark</item>
+        <item name="android:windowBackground">@color/surface_dark</item>
+        <item name="android:statusBarColor">@color/surface_dark</item>
+        <item name="android:navigationBarColor">@color/surface_dark</item>
+
+        <item name="colorGlassFill">@color/glass_fill_dark</item>
+        <item name="colorGlassFillPressed">@color/glass_fill_pressed_dark</item>
+        <item name="colorGlassBorder">@color/glass_border_dark</item>
+        <item name="colorGlassBorderPressed">@color/glass_border_pressed_dark</item>
+        <item name="colorIconActionPressed">@color/icon_action_pressed_dark</item>
+        <item name="colorClockText">@color/clock_text_dark</item>
+        <item name="colorClockShadow">@color/clock_shadow_dark</item>
+        <item name="colorWallpaperTop">@color/wallpaper_top_dark</item>
+        <item name="colorWallpaperBottom">@color/wallpaper_bottom_dark</item>
+    </style>
+</resources>
